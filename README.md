@@ -1,7 +1,18 @@
 # Industry Chain Analyzer
 
+![License](https://img.shields.io/badge/license-unspecified-lightgrey)
+![Status](https://img.shields.io/badge/status-active-success)
+![Skill](https://img.shields.io/badge/Claude%20Code-Skill-blue)
+![Domain](https://img.shields.io/badge/domain-Industry%20Chain%20Research-8A2BE2)
+
 面向投研场景的产业链分析 Skill：
 输入行业或公司，输出上游/中游/下游拆解 + Mermaid 图谱 + 简要研判。
+
+## 首页展示图
+
+> 具身智能产业链示意（示例输出）
+
+![具身智能产业链示意图](./assets/embodied-chain.png)
 
 ## 这个仓库包含什么
 
