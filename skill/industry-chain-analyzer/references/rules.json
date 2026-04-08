@@ -1,0 +1,23 @@
+{
+    "analysis_dimensions": [
+        "upstream",
+        "midstream",
+        "downstream"
+    ],
+    "extraction_rules": {
+        "core_barrier": "Identify the primary technological, financial, or resource monopoly barriers for each segment.",
+        "representative_enterprises": "List 2-5 representative companies (preferably publicly traded or well-known industry leaders) for each segment.",
+        "prosperity_and_risk": "Analyze current supply-demand dynamics, price trends, policy impacts, or potential risks (e.g., overcapacity, technological substitution)."
+    },
+    "mermaid_constraints": {
+        "graph_type": "TD",
+        "node_style": "Use clear, concise node names. Avoid excessively long text inside nodes.",
+        "edge_style": "Use directed edges (-->) to show the flow of materials, products, or value.",
+        "subgraph_usage": "Group related nodes into subgraphs (e.g., 'Upstream', 'Midstream', 'Downstream') for better visual organization."
+    },
+    "boundary_handling": {
+        "unclear_industry": "If the industry or company is ambiguous or too broad, ask the user for clarification before generating the full report.",
+        "emerging_concepts": "For newly emerging industries with unclear boundaries, state the assumptions made and focus on the most probable or currently accepted value chain.",
+        "company_focus": "If the query is a specific company, place it centrally in the 'Midstream' or its actual core business segment, and clearly map its specific suppliers and customers."
+    }
+}
